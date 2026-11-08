@@ -4,7 +4,7 @@ title: Privacy Policy — Room Redesign
 permalink: /apps/room-redesign/privacy/
 ---
 
-Last updated: 29 October 2026.
+Last updated: 9 November 2026.
 
 Room Redesign (“the app”) is made by Mehmet Burak Sayıcı. This page explains what the app sends, what it stores, and who receives it. It covers the iPhone app. It is not a privacy policy for the rest of this website.
 
@@ -47,9 +47,15 @@ We store the country and language you choose so searches use the right stores an
 
 We keep the account, conversation text, usage events, and purchase records until you delete the account in the app (Me → Delete my account). Deleting removes that user, their conversations, and unused credits from our server. It cannot be undone. Apple may still keep the purchase in your Apple ID. Signing out only disconnects this phone; your credits stay with your Apple ID.
 
-## Tracking
+## Advertising and tracking
 
-We do not use advertising identifiers. We do not track you across other companies’ apps or websites. We do not sell personal information.
+We advertise the app on Meta (Facebook and Instagram) and TikTok, and we measure which ads lead people to install it and buy credits. The app shows Apple’s tracking prompt before any of this starts.
+
+**If you tap Allow**, the app shares your device’s advertising identifier (IDFA), device details such as model and system version, that the app was installed or opened, that you signed in, that you started or finished a design and spent credits on it, and the amount and currency of a credit purchase. Your name and email are not included. Meta and TikTok receive this directly from their software in the app. Each company handles this data under its own policy: [Meta](https://www.facebook.com/privacy/policy/), [TikTok](https://www.tiktok.com/legal/page/row/privacy-policy/en).
+
+**If you tap Ask App Not to Track**, none of this is sent and the app does not read your advertising identifier. Apple may still report that an ad led to an install, without identifying you. You can change your answer at any time in Settings → Privacy & Security → Tracking.
+
+Your room photos, redesigned images, the text you type, your searches, and the products you view are never shared with these advertising companies. We do not sell your data.
 
 ## Children
 
