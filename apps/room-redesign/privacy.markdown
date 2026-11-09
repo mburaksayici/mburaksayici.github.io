@@ -39,6 +39,10 @@ Purchases are processed by Apple. We store the product you bought and the transa
 
 The app also keeps a random install id on your phone to tell this installation apart.
 
+## Feedback
+
+If you send feedback from the app, we store your message with your account, along with the app version, device type, system version, and language, so we can read it. It is deleted when you delete your account.
+
 ## Country, language, and service protection
 
 We store the country and language you choose so searches use the right stores and language. To protect the service from abuse, the app proves it is a genuine copy using Apple’s App Attest, and we count requests per account. We also record basic usage events (such as which screen you opened or that you opened a store page) linked to your account to understand which features are used.
