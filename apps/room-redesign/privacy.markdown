@@ -4,7 +4,7 @@ title: Privacy Policy — Room Redesign
 permalink: /apps/room-redesign/privacy/
 ---
 
-Last updated: 9 November 2026.
+Last updated: 28 November 2026.
 
 Room Redesign (“the app”) is made by Mehmet Burak Sayıcı. This page explains what the app sends, what it stores, and who receives it. It covers the iPhone app. It is not a privacy policy for the rest of this website.
 
@@ -21,7 +21,9 @@ Both go through our server on Google Cloud first. We do not sell your data. The 
 
 ## Room photos
 
-We do not store your room photos or the redesigned images on our server. They pass through it to the AI provider and back to your phone. Your rooms and their images are saved on your phone, and they are removed from it when you delete them or delete the app.
+A single-room redesign does not keep your room photo or the redesigned image on our server. They pass through it to the AI provider and back to your phone, and your rooms are saved on your phone until you delete them or delete the app.
+
+**Design your whole home** works differently, because your home has to be there next time you open it. When you add a room, we store its photo, its floor plan, every design version of it, the style you chose and the products shown, in a private area of our Google Cloud storage and database that only your account can read. Your home appears on your other devices that sign in to the same account. These are deleted when you delete the room, or your account (Me → Delete my account). A home video you film or choose stays on your phone: the app picks a few small still pictures from it and sends them to our server and to OpenAI only to work out which pictures show the same room. Those pictures are not stored.
 
 ## Text, searches, and likes
 
@@ -49,7 +51,7 @@ We store the country and language you choose so searches use the right stores an
 
 ## How long we keep it
 
-We keep the account, conversation text, usage events, and purchase records until you delete the account in the app (Me → Delete my account). Deleting removes that user, their conversations, and unused credits from our server. It cannot be undone. Apple may still keep the purchase in your Apple ID. Signing out only disconnects this phone; your credits stay with your Apple ID.
+We keep the account, conversation text, usage events, and purchase records until you delete the account in the app (Me → Delete my account). Deleting removes that user, their conversations, their homes with every stored room photo and design, and unused credits from our server. It cannot be undone. Apple may still keep the purchase in your Apple ID. Signing out only disconnects this phone; your credits stay with your Apple ID.
 
 ## Advertising and tracking
 
