@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "What 372 Developers Actually Run for Agentic Coding"
+title:  "What 372 HN Developers Actually Run for Agentic Coding"
 categories: blog
 ---
 
