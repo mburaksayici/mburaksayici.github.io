@@ -15,7 +15,7 @@ Hacker News asked [what agentic coding setup people run](https://news.ycombinato
 - **23%** have built their own tools on top of the agents.
 - **65%** use Claude. **32%** pay for both Claude and ChatGPT or Codex.
 - When one AI checks another AI's code, **87%** of the time it's a model from a different company.
-- Spending is split: **36%** pay USD 30 a month or less, **35%** pay more than USD 150.
+- Spending is split: **37%** pay USD 30 a month or less, **35%** pay more than USD 150.
 - Only **13%** mention running their agents in a sandbox or VM.
 - **39%** use at least one open-weight model, DeepSeek most often.
 
@@ -54,6 +54,7 @@ The people running the most agents didn't find a better model. They built a bett
 {% include agentic/harness.html %}
 
 - **Claude Code leads at 36%**, then Codex (26%), Pi (20%) and OpenCode (19%).
+- **30% use two or more coding agents**, most often Claude Code plus Codex. Another 24% use something else: their own harness, Antigravity, Kiro, Cline, Hermes, or just don't name the tool.
 - **Editor plugins barely show up**: GitHub Copilot 5%, Cursor 4%.
 
 ## Which models people use
@@ -67,7 +68,7 @@ The people running the most agents didn't find a better model. They built a bett
 
 {% include agentic/spend.html %}
 
-- **Few people pay a middle amount.** 36% pay USD 30 or less, 35% pay more than USD 150, and only 18% are in between.
+- **Few people pay a middle amount.** 37% pay USD 30 or less, 35% pay more than USD 150, and only 18% are in between.
 - **18 people run several accounts with the same company**, 15 of them with Claude, to get past weekly limits: [&ldquo;Mostly to get enough Fable usage.&rdquo;](https://news.ycombinator.com/item?id=50373684)
 - At the top: [&ldquo;Getting to be a real expensive hobby.&rdquo;](https://news.ycombinator.com/item?id=50375539) At the bottom: [&ldquo;This is more than enough for my personal use.&rdquo;](https://news.ycombinator.com/item?id=50378907)
 
