@@ -2,30 +2,32 @@
 layout: post
 ---
 
-<div style="display: flex; align-items: center;">
-  <div style="flex: 1;">
-    <div style="flex: 1; text-align: right;">
-    <img src="assets/images/mburaksayici.jpeg" alt="Profile Image" align="right"  style="border-radius: 50%; width: 250px; height: 250px;">
+<div class="home-head">
+  <img src="assets/images/mburaksayici.jpeg" alt="Burak">
+  <p>AI Research and Product Engineer</p>
+</div>
+
+<div class="snake">
+  <div class="row">
+    <a class="node edu" href="https://www.bilkent.edu.tr" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-bilkent.edu.tr.png" alt="Bilkent University"></div><span class="n">1</span><span class="t">Bilkent University</span><span class="d">2016 – 2020</span><span class="s">B.Sc. Industrial Engineering</span><div class="tip"><ul><li>B.Sc. Industrial Engineering, Ankara</li></ul><em>Education & teaching &middot; click to open &rarr;</em></div></a>
+    <a class="node edu" href="https://udemy.com/MakineOgrenmesi" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-udemy.com.png" alt="Udemy"></div><span class="n">2</span><span class="t">Udemy</span><span class="d">2018</span><span class="s">Practical CNN course: Beyond MNIST</span><div class="tip"><ul><li>Beyond MNIST Example: Practical Convolutional NNs</li><li>Practical convolutional neural networks course</li></ul><em>Education & teaching &middot; click to open &rarr;</em></div></a>
+    <a class="node edu" href="https://youtube.com/MakineOgrenmesi" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-youtube.com.png" alt="YouTube"></div><span class="n">3</span><span class="t">YouTube</span><span class="d">ML &amp; DL channel</span><span class="s">ML &amp; DL tutorials, 13k+ subscribers</span><div class="tip"><ul><li>Tutoring on machine learning and deep learning</li><li>13k+ subscribers and 600k+ views (per CV)</li></ul><em>Education & teaching &middot; click to open &rarr;</em></div></a>
+    <a class="node research" href="https://arxiv.org/abs/2002.04836" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-stanford.edu.png" alt="Stanford University"></div><span class="n">4</span><span class="t">Stanford University</span><span class="d">Jun – Dec 2019</span><span class="s">Attention CNNs on liver-cancer pathology slides; arXiv preprint</span><div class="tip"><ul><li>Undergraduate visiting research internship, Mountain View, CA</li><li>Multi-Field of View Attention CNNs on the TCGA-LIHC dataset</li><li>PyTorch architectures, experiments on Sherlock</li><li>Preprint on arXiv, with Rikiya Yamashita, Prof. Daniel Rubin, Asst. Prof. Jeanne Shen</li></ul><em>Research &middot; click to open &rarr;</em></div></a>
   </div>
-
-    <p>
-    I'm Burak, ML lover/researcher/engineer dating back to 2017, with nearly four years spent on Healthcare AI. Not claiming I'm perfect on all, but I have put a lot of effort into each of them at different eras. Mostly in CV but now switching to LLMs.
-     </p>
-      <p>
-    Currently, I'm working as LLM Engineer at Career.io. Lately, I was providing consultancy services for startups, and I've had several attempts at founding as well. Previously, I've leveraged <a href="https://gesund.ai" target="_blank">GesundAI</a> to CB Insights AI 100 as its first engineer and learned tons of startup skills (how to build/design a product, lead a business contract, being a 10x engineer). 
-   </p>
-
- <p>
-    On the research side, I've built the xAI library <a href="https://github.com/mburaksayici/Why" target="_blank">Why</a>, preprinted on attention networks at <a href="https://arxiv.org/abs/2002.04836v1" target="_blank">Stanford BDS in 2019</a>, and worked on various ML applications in nano-scale micromilling.
-  </p>
-
- <p>
-This isn't my first time publishing content. I have a <a href="https://youtube.com/MakineOgrenmesi" target="_blank">YouTube channel on ML&DL</a> with 15k+ subscribers and 750k+ views, published an <a href="https://udemy.com/MakineOgrenmesi" target="_blank">Udemy course</a>, and was an ML blogger back then.  
- </p>
- <p>
-Reach me through <a href="mailto:mburaksayici@gmail.com">here</a>.
-</p>
+  <div class="row rev">
+    <a class="node research" href="https://github.com/mburaksayici/BayesianLearningForMicroMilling" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-bilkent.edu.tr.png" alt="Micro Milling"></div><span class="n">5</span><span class="t">Micro Milling</span><span class="d">Dec 2019</span><span class="s">Bayesian modeling of tool wear and cutting forces</span><div class="tip"><ul><li>Bayesian learning to predict forces and tool life in micro milling</li><li>Tool wear modeling, Bayesian parameter optimization with MCMC via PyMC3</li><li>Supervised by Prof. Yiğit Karpat</li></ul><em>Research &middot; click to open &rarr;</em></div></a>
+    <a class="node work" href="https://www.calikenerji.com" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-calikenerji.com.png" alt="Çalık Energy"></div><span class="n">6</span><span class="t">Çalık Energy</span><span class="d">Sep 2020 – Jun 2021</span><span class="s">Day-ahead electricity load forecasting</span><div class="tip"><ul><li>Data Scientist, Istanbul</li><li>Day-ahead electricity load forecasting for 7000+ subscribers, boosted-tree models</li><li>Feature tracking, ensembling and selection</li><li>Feature importance with SHAP / ELI5 / LIME</li></ul><em>Work &middot; click to open &rarr;</em></div></a>
+    <a class="node work" href="https://gesund.ai" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-gesund.ai.png" alt="Gesund AI"></div><span class="n">7</span><span class="t">Gesund AI</span><span class="d">Sep 2021 – May 2024</span><span class="s">First &amp; lead engineer of a medical-AI MLOps platform</span><div class="tip"><ul><li>Lead ML Engineer, remote</li><li>First and lead engineer of the Gesund MLOps Platform, in CB Insights AI 100 (2024) next to OpenAI</li><li>Clinical validation and subcohort analysis of medical CNN models</li><li>In-house Auto-ML platform for CV models, FastAPI services</li><li>MongoDB, RabbitMQ, ELK, CI/CD</li></ul><em>Work &middot; click to open &rarr;</em></div></a>
+    <a class="node research" href="https://github.com/mburaksayici/Why" target="_blank" rel="noopener"><div class="logo"><img class="full" src="assets/images/logo-why.png" alt="Why"></div><span class="n">8</span><span class="t">Why</span><span class="d">Jan 2022</span><span class="s">Explainable-AI library for computer vision</span><div class="tip"><ul><li>A cited, framework-agnostic explainable AI library for computer vision</li></ul><em>Research &middot; click to open &rarr;</em></div></a>
+  </div>
+  <div class="row">
+    <a class="node work" href="https://career.io" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-career.io.png" alt="career.io"></div><span class="n">9</span><span class="t">career.io</span><span class="d">Oct 2024 – Sep 2025</span><span class="s">LLM + RAG mock-interview coach, 5,000+ users a month</span><div class="tip"><ul><li>LLM Engineer, remote</li><li>Conversational AI for an LLM + RAG interview prep product, real-time streaming mock interviews</li><li>Retrieval pipelines over company questions, prompt engineering for feedback</li><li>5,000+ users monthly</li></ul><em>Work &middot; click to open &rarr;</em></div></a>
+    <a class="node swe" href="https://github.com/mburaksayici/smallevals" target="_blank" rel="noopener"><div class="logo"><img class="full" src="assets/images/logo-smallevals.png" alt="smallevals"></div><span class="n">10</span><span class="t">smallevals</span><span class="d">Nov 2025</span><span class="s">Tiny-model evaluation of RAG retrieval, offline on CPU</span><div class="tip"><ul><li>CPU-fast, GPU-blazing-fast offline retrieval evaluation for RAG systems</li><li>Tiny QA models, local evaluation with finetuned Qwen 0.6B models</li></ul><em>SWE / side projects &middot; click to open &rarr;</em></div></a>
+    <a class="node work" href="https://surgohealth.com" target="_blank" rel="noopener"><div class="logo"><img class="" src="assets/images/logo-surgohealth.com.png" alt="Surgo Health"></div><span class="n">11</span><span class="t">Surgo Health</span><span class="d">Dec 2025 – Present</span><span class="s">Voice &amp; conversational AI for public-health research</span><div class="tip"><ul><li>AI Engineer, remote</li><li>Derin: AI interview platform for public health research, 10+ clients, 50K+ participants; stateful multi-turn LLM engine, web, WhatsApp and voice</li><li>Voice AI agent end to end, 100+ participants: SIP via Twilio and LiveKit, Azure VM Scale Sets, Terraform</li><li>Chat with Data: agentic survey analysis, Pydantic AI, SSE, LLM-as-a-judge, SigNoz</li><li>Databricks pipelines, MLflow tracing, GitHub Actions</li></ul><em>Work &middot; click to open &rarr;</em></div></a>
+    <a class="node swe" href="https://apps.apple.com/us/app/room-redesign-room-makeover/id6819215257" target="_blank" rel="noopener"><div class="logo"><img class="full" src="assets/images/logo-roomredesign.jpg" alt="Room Redesign"></div><span class="n">12</span><span class="t">Room Redesign</span><span class="d">Nov 2026</span><span class="s">iOS app: AI room makeovers with shoppable products</span><div class="tip"><ul><li>iOS app that redesigns your room with AI, spots what is missing and decorates it with shoppable products in 100+ countries</li><li>Solo developer, 100+ downloads</li></ul><em>SWE / side projects &middot; click to open &rarr;</em></div></a>
   </div>
 </div>
+
+<p>Reach me through <a href="mailto:mburaksayici@gmail.com">here</a>.</p>
 
 <p>Kudos to <a href="https://huyenchip.com" target="_blank">Chip Huyen</a>, I've literally been influenced a lot by her website.</p>
