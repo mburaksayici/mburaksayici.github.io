@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Know Your Codebase In and Out, or Not at All"
-date:   2026-12-22 00:00:00 +0300
+date:   2026-12-22 12:00:00 +0300
 categories: blog
 ---
 
